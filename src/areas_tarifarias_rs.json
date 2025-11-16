@@ -1,0 +1,2658 @@
+{
+  "areas_tarifarias": [
+    {
+      "area": "512",
+      "nome": "PORTO ALEGRE",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ALTO FELIZ",
+          "sigla": "AAFZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ALVORADA",
+          "sigla": "AVA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ARARICA",
+          "sigla": "ARRC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARAO",
+          "sigla": "BRB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARRA DO RIBEIRO",
+          "sigla": "BRO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOM PRINCIPIO",
+          "sigla": "BPR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BROCHIER",
+          "sigla": "BMT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CACHOEIRINHA",
+          "sigla": "CHN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPO BOM",
+          "sigla": "CBM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANOAS",
+          "sigla": "CAN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPELA DE SANTANA",
+          "sigla": "CQN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOIS IRMAOS",
+          "sigla": "DSR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ELDORADO DO SUL",
+          "sigla": "ESU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESTANCIA VELHA",
+          "sigla": "EVA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESTEIO",
+          "sigla": "EIO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FELIZ",
+          "sigla": "FIZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GLORINHA",
+          "sigla": "GLI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GRAVATAI",
+          "sigla": "GTI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GUAIBA",
+          "sigla": "GUB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HARMONIA",
+          "sigla": "HMN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IGREJINHA",
+          "sigla": "IJH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IVOTI",
+          "sigla": "IVI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LINDOLFO COLLOR",
+          "sigla": "LFCR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LINHA NOVA",
+          "sigla": "LHNO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARATA",
+          "sigla": "MRAT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARIANA PIMENTEL",
+          "sigla": "MAPI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MONTENEGRO",
+          "sigla": "MGO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MORRO REUTER",
+          "sigla": "MORU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA HARTZ",
+          "sigla": "NVH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA SANTA RITA",
+          "sigla": "NVSR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO HAMBURGO",
+          "sigla": "NHO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PARECI NOVO",
+          "sigla": "PRNO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PAROBE",
+          "sigla": "PAK"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTAO",
+          "sigla": "PTO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTO ALEGRE",
+          "sigla": "PAE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PRESIDENTE LUCENA",
+          "sigla": "PDLC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SALVADOR DO SUL",
+          "sigla": "SVD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA MARIA DO HERVAL",
+          "sigla": "SQV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DO HORTENCIO",
+          "sigla": "SHC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SÃO JOSÉ DO SUL",
+          "sigla": "SAJU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO LEOPOLDO",
+          "sigla": "SLE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO PEDRO DA SERRA",
+          "sigla": "SOPR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO SEBASTIAO DO CAI",
+          "sigla": "SBC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO VENDELINO",
+          "sigla": "SVZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAPIRANGA",
+          "sigla": "SPG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAPUCAIA DO SUL",
+          "sigla": "SPS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SERTAO SANTANA",
+          "sigla": "SESA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAQUARA",
+          "sigla": "TQR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES COROAS",
+          "sigla": "TSS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUPANDI",
+          "sigla": "TAD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VALE REAL",
+          "sigla": "VLRE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VIAMAO",
+          "sigla": "VAO"
+        }
+      ]
+    },
+    {
+      "area": "513",
+      "nome": "OSORIO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ARROIO DO SAL",
+          "sigla": "AKS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BALNEARIO PINHAL",
+          "sigla": "BNPH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPAO DA CANOA",
+          "sigla": "KDK"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPIVARI DO SUL",
+          "sigla": "CVAR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CARAA",
+          "sigla": "CRAA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CIDREIRA",
+          "sigla": "CFD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOM PEDRO DE ALCANTARA",
+          "sigla": "DPAT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IMBE",
+          "sigla": "IBD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ITATI",
+          "sigla": "ITAT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MAMPITUBA",
+          "sigla": "MPTB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MAQUINE",
+          "sigla": "MAQN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MORRINHOS DO SUL",
+          "sigla": "MHOS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "OSORIO",
+          "sigla": "OSR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PALMARES DO SUL",
+          "sigla": "PWW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RIOZINHO",
+          "sigla": "RZO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ROLANTE",
+          "sigla": "RTE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO ANTONIO DA PATRULHA",
+          "sigla": "SON"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TERRA DE AREIA",
+          "sigla": "TAE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TORRES",
+          "sigla": "TES"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRAMANDAI",
+          "sigla": "TRI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES CACHOEIRAS",
+          "sigla": "TCC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES FORQUILHAS",
+          "sigla": "TRFO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "XANGRI-LA",
+          "sigla": "XNLA"
+        }
+      ]
+    },
+    {
+      "area": "515",
+      "nome": "SANTA CRUZ DO SUL",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ANTA GORDA",
+          "sigla": "ATY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ARROIO DO MEIO",
+          "sigla": "AOI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ARROIO DO TIGRE",
+          "sigla": "AOT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ARVOREZINHA",
+          "sigla": "AVZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOM RETIRO DO SUL",
+          "sigla": "BRL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOQUEIRAO DO LEAO",
+          "sigla": "BQL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANDELARIA",
+          "sigla": "CND"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANUDOS DO VALE",
+          "sigla": "CNDV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPITAO",
+          "sigla": "CPIT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COLINAS",
+          "sigla": "CLNS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COQUEIRO BAIXO",
+          "sigla": "COBI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRUZEIRO DO SUL",
+          "sigla": "CZR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOUTOR RICARDO",
+          "sigla": "DRRO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ENCANTADO",
+          "sigla": "ETD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESTRELA",
+          "sigla": "ETA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESTRELA VELHA",
+          "sigla": "ESVE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FAZENDA VILANOVA",
+          "sigla": "FZVN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FORQUETINHA",
+          "sigla": "FQNA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GRAMADO XAVIER",
+          "sigla": "GRXA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HERVEIRAS",
+          "sigla": "ERVE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IBARAMA",
+          "sigla": "IBQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ILOPOLIS",
+          "sigla": "ILP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IMIGRANTE",
+          "sigla": "IMT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ITAPUCA",
+          "sigla": "ITAP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAGOA BONITA DO SUL",
+          "sigla": "LABO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAGOAO",
+          "sigla": "LAA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAJEADO",
+          "sigla": "LJO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARQUES DE SOUZA",
+          "sigla": "MASU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MATO LEITAO",
+          "sigla": "MALE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MUCUM",
+          "sigla": "MWM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA BRESCIA",
+          "sigla": "NBE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PASSA SETE",
+          "sigla": "PASE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PAVERAMA",
+          "sigla": "PVM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "POCO DAS ANTAS",
+          "sigla": "PKA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "POUSO NOVO",
+          "sigla": "PUV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PROGRESSO",
+          "sigla": "PRQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PUTINGA",
+          "sigla": "PUG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RELVADO",
+          "sigla": "RVA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ROCA SALES",
+          "sigla": "ROS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA CLARA DO SUL",
+          "sigla": "SCLS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA CRUZ DO SUL",
+          "sigla": "SCR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SEGREDO",
+          "sigla": "SGF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SERIO",
+          "sigla": "SRIO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SINIMBU",
+          "sigla": "SINI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SOBRADINHO",
+          "sigla": "SHO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TABAI",
+          "sigla": "TABI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAQUARI",
+          "sigla": "TUI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TEUTONIA",
+          "sigla": "TUN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRAVESSEIRO",
+          "sigla": "TRAE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUNAS",
+          "sigla": "THS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VALE DO SOL",
+          "sigla": "VSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VENANCIO AIRES",
+          "sigla": "VAI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VERA CRUZ",
+          "sigla": "VEZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VESPASIANO CORREA",
+          "sigla": "VECR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "WESTFALIA",
+          "sigla": "WSTF"
+        }
+      ]
+    },
+    {
+      "area": "516",
+      "nome": "CACHOEIRA DO SUL",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "CACHOEIRA DO SUL",
+          "sigla": "CCR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CERRO BRANCO",
+          "sigla": "CQB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ENCRUZILHADA DO SUL",
+          "sigla": "ESL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO CABRAIS",
+          "sigla": "NVCS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PANTANO GRANDE",
+          "sigla": "PBG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PASSO DO SOBRADO",
+          "sigla": "PSSO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RIO PARDO",
+          "sigla": "RIP"
+        }
+      ]
+    },
+    {
+      "area": "517",
+      "nome": "CAMAQUA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "AMARAL FERRADOR",
+          "sigla": "AFD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ARAMBARE",
+          "sigla": "ARMB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMAQUA",
+          "sigla": "CAM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CERRO GRANDE DO SUL",
+          "sigla": "CGZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHUVISCA",
+          "sigla": "CHVA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRISTAL",
+          "sigla": "CIJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOM FELICIANO",
+          "sigla": "DMF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MOSTARDAS",
+          "sigla": "MST"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SENTINELA DO SUL",
+          "sigla": "SASL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAPES",
+          "sigla": "TPS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAVARES",
+          "sigla": "TVE"
+        }
+      ]
+    },
+    {
+      "area": "518",
+      "nome": "SAO JERONIMO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ARROIO DOS RATOS",
+          "sigla": "ADR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARAO DO TRIUNFO",
+          "sigla": "BATU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BUTIA",
+          "sigla": "BUA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHARQUEADAS",
+          "sigla": "CQU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GENERAL CAMARA",
+          "sigla": "GLC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MINAS DO LEAO",
+          "sigla": "MILE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JERONIMO",
+          "sigla": "SJO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRIUNFO",
+          "sigla": "TRF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VALE VERDE",
+          "sigla": "VEVR"
+        }
+      ]
+    },
+    {
+      "area": "532",
+      "nome": "PELOTAS",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ARROIO DO PADRE",
+          "sigla": "ARPA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANGUCU",
+          "sigla": "CGU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPAO DO LEAO",
+          "sigla": "KPL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MORRO REDONDO",
+          "sigla": "MRF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PELOTAS",
+          "sigla": "PLT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RIO GRANDE",
+          "sigla": "RGR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DO NORTE",
+          "sigla": "SSN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO LOURENCO DO SUL",
+          "sigla": "SLL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TURUCU",
+          "sigla": "TRC"
+        }
+      ]
+    },
+    {
+      "area": "532A",
+      "nome": "PIRATINI",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "CERRITO",
+          "sigla": "CRTO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PEDRO OSORIO",
+          "sigla": "POO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PIRATINI",
+          "sigla": "PTN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTANA DA BOA VISTA",
+          "sigla": "SAV"
+        }
+      ]
+    },
+    {
+      "area": "532B",
+      "nome": "BAGE",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ACEGUA",
+          "sigla": "ACEG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BAGE",
+          "sigla": "BGE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANDIOTA",
+          "sigla": "CDTA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOM PEDRITO",
+          "sigla": "DPO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HERVAL",
+          "sigla": "HVL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HULHA NEGRA",
+          "sigla": "HUNE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PEDRAS ALTAS",
+          "sigla": "PEAL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PINHEIRO MACHADO",
+          "sigla": "PHM"
+        }
+      ]
+    },
+    {
+      "area": "532C",
+      "nome": "JAGUARAO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ARROIO GRANDE",
+          "sigla": "AOG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHUI",
+          "sigla": "CHUI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JAGUARAO",
+          "sigla": "JAO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA VITORIA DO PALMAR",
+          "sigla": "SVR"
+        }
+      ]
+    },
+    {
+      "area": "542",
+      "nome": "CAXIAS DO SUL",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ANTONIO PRADO",
+          "sigla": "AOD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPESTRE DA SERRA",
+          "sigla": "CPTE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANELA",
+          "sigla": "CEN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAXIAS DO SUL",
+          "sigla": "CSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FARROUPILHA",
+          "sigla": "FRL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FLORES DA CUNHA",
+          "sigla": "FCA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GRAMADO",
+          "sigla": "GDO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA PADUA",
+          "sigla": "NOPD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA PETROPOLIS",
+          "sigla": "NVP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA ROMA DO SUL",
+          "sigla": "NRX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PICADA CAFE",
+          "sigla": "PCCA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO FRANCISCO DE PAULA",
+          "sigla": "SFP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO MARCOS",
+          "sigla": "SCS"
+        }
+      ]
+    },
+    {
+      "area": "542A",
+      "nome": "VACARIA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "BOM JESUS",
+          "sigla": "BMJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMBARA DO SUL",
+          "sigla": "CLW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IPE",
+          "sigla": "IPF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JAQUIRANA",
+          "sigla": "JQR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MONTE ALEGRE DOS CAMPOS",
+          "sigla": "MALX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MUITOS CAPOES",
+          "sigla": "MUCP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DOS AUSENTES",
+          "sigla": "SJST"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VACARIA",
+          "sigla": "VAA"
+        }
+      ]
+    },
+    {
+      "area": "542B",
+      "nome": "LAGOA VERMELHA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "BARRACAO",
+          "sigla": "BCO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CACIQUE DOBLE",
+          "sigla": "CQD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAPÃO BONITO DO SUL",
+          "sigla": "COBT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CASEIROS",
+          "sigla": "CFR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DAVID CANABARRO",
+          "sigla": "DVC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESMERALDA",
+          "sigla": "ESD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IBIRAIARAS",
+          "sigla": "IBS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAGOA VERMELHA",
+          "sigla": "LV H"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PINHAL DA SERRA",
+          "sigla": "PISE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO EXPEDITO DO SUL",
+          "sigla": "SAEX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DO OURO",
+          "sigla": "SOU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUPANCI DO SUL",
+          "sigla": "TUPC"
+        }
+      ]
+    },
+    {
+      "area": "542C",
+      "nome": "BENTO GONCALVES",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ANDRE DA ROCHA",
+          "sigla": "ADH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BENTO GONCALVES",
+          "sigla": "BGV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOA VISTA DO SUL",
+          "sigla": "BTSU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CARLOS BARBOSA",
+          "sigla": "CLB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CORONEL PILAR",
+          "sigla": "COPL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COTIPORA",
+          "sigla": "CWK"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOIS LAJEADOS",
+          "sigla": "DLD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FAGUNDES VARELA",
+          "sigla": "FVL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GARIBALDI",
+          "sigla": "GRD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GUABIJU",
+          "sigla": "GBJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GUAPORE",
+          "sigla": "GAO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MONTE BELO DO SUL",
+          "sigla": "MOBE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA ARACA",
+          "sigla": "NOV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA BASSANO",
+          "sigla": "NOB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA PRATA",
+          "sigla": "NPT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PARAI",
+          "sigla": "PWI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PROTASIO ALVES",
+          "sigla": "PTV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA TEREZA",
+          "sigla": "STTS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JORGE",
+          "sigla": "SQQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO VALENTIM DO SUL",
+          "sigla": "SAVM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SERAFINA CORREA",
+          "sigla": "SFO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "UNIAO DA SERRA",
+          "sigla": "UOSR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VERANOPOLIS",
+          "sigla": "VNS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VILA FLORES",
+          "sigla": "VLF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VISTA ALEGRE DO PRATA",
+          "sigla": "VAT"
+        }
+      ]
+    },
+    {
+      "area": "543",
+      "nome": "PASSO FUNDO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "AGUA SANTA",
+          "sigla": "AHS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ALMIRANTE TAMANDARE DO SUL",
+          "sigla": "ALTM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARRA FUNDA",
+          "sigla": "BAFU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMARGO",
+          "sigla": "CGQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPINAS DO SUL",
+          "sigla": "CPY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CARAZINHO",
+          "sigla": "CIO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CASCA",
+          "sigla": "CSX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHAPADA",
+          "sigla": "CPD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHARRUA",
+          "sigla": "CHBA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CIRIACO",
+          "sigla": "CXR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COLORADO",
+          "sigla": "CXL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CONSTANTINA",
+          "sigla": "CTW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COQUEIROS DO SUL",
+          "sigla": "COQI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "COXILHA",
+          "sigla": "COXL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ENGENHO VELHO",
+          "sigla": "ENVL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "EREBANGO",
+          "sigla": "ERB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ERNESTINA",
+          "sigla": "ENS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESTACAO",
+          "sigla": "EGV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FLORIANO PEIXOTO",
+          "sigla": "FLPX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GENTIL",
+          "sigla": "GNTL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GETULIO VARGAS",
+          "sigla": "GVR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IBIACA",
+          "sigla": "IBK"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IPIRANGA DO SUL",
+          "sigla": "IZG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARAU",
+          "sigla": "MRA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MATO CASTELHANO",
+          "sigla": "MTCH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MONTAURI",
+          "sigla": "MTY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MULITERNO",
+          "sigla": "MULI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NAO-ME-TOQUE",
+          "sigla": "NMT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NICOLAU VERGUEIRO",
+          "sigla": "NIVE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA BOA VISTA",
+          "sigla": "NVBV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO XINGU",
+          "sigla": "NVXG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PASSO FUNDO",
+          "sigla": "PAS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PONTAO",
+          "sigla": "PONO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RONDA ALTA",
+          "sigla": "RDA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RONDINHA",
+          "sigla": "RDI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANANDUVA",
+          "sigla": "SUV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA CECILIA DO SUL",
+          "sigla": "STCE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO ANTONIO DO PALMA",
+          "sigla": "SNTO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO ANTONIO DO PLANALTO",
+          "sigla": "SNAT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO DOMINGOS DO SUL",
+          "sigla": "SDQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SARANDI",
+          "sigla": "SRD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SERTAO",
+          "sigla": "STW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAPEJARA",
+          "sigla": "TJR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TIO HUGO",
+          "sigla": "TOHG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES PALMEIRAS",
+          "sigla": "TPM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VANINI",
+          "sigla": "VAN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VICTOR GRAEFF",
+          "sigla": "VGF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VILA LANGARO",
+          "sigla": "VLLA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VILA MARIA",
+          "sigla": "VMA"
+        }
+      ]
+    },
+    {
+      "area": "543A",
+      "nome": "ERECHIM",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ARATIBA",
+          "sigla": "ARB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "AUREA",
+          "sigla": "AUW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARAO DE COTEGIPE",
+          "sigla": "BCG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARRA DO RIO AZUL",
+          "sigla": "BARZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BENJAMIN CONSTANT DO SUL",
+          "sigla": "BECO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CARLOS GOMES",
+          "sigla": "CLGO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CENTENARIO",
+          "sigla": "CENN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRUZALTENSE",
+          "sigla": "CZX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ENTRE RIOS DO SUL",
+          "sigla": "ERI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ERECHIM",
+          "sigla": "ERE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ERVAL GRANDE",
+          "sigla": "EVE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FAXINALZINHO",
+          "sigla": "FXZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GAURAMA",
+          "sigla": "GAU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GRAMADO DOS LOUREIROS",
+          "sigla": "GRLO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ITATIBA DO SUL",
+          "sigla": "ITL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JACUTINGA",
+          "sigla": "JTG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MACHADINHO",
+          "sigla": "MHH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARCELINO RAMOS",
+          "sigla": "MEL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MARIANO MORO",
+          "sigla": "MMO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MAXIMILIANO DE ALMEIDA",
+          "sigla": "MXM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NONOAI",
+          "sigla": "NNI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PAIM FILHO",
+          "sigla": "PMF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PAULO BENTO",
+          "sigla": "PABE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PONTE PRETA",
+          "sigla": "POPA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "QUATRO IRMAOS",
+          "sigla": "QTIR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RIO DOS INDIOS",
+          "sigla": "RIID"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOAO DA URTIGA",
+          "sigla": "SVU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO VALENTIM",
+          "sigla": "SVM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SEVERIANO DE ALMEIDA",
+          "sigla": "SWA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES ARROIOS",
+          "sigla": "THA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRINDADE DO SUL",
+          "sigla": "TND"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VIADUTOS",
+          "sigla": "VDS"
+        }
+      ]
+    },
+    {
+      "area": "543B",
+      "nome": "SOLEDADE",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ALTO ALEGRE",
+          "sigla": "AAY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARROS CASSAL",
+          "sigla": "BSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPOS BORGES",
+          "sigla": "CBG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESPUMOSO",
+          "sigla": "EPO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FONTOURA XAVIER",
+          "sigla": "FXV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IBIRAPUITA",
+          "sigla": "IBZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IBIRUBA",
+          "sigla": "IBR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAGOA DOS TRES CANTOS",
+          "sigla": "LTCS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MORMACO",
+          "sigla": "MORM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA ALVORADA",
+          "sigla": "NAV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "QUINZE DE NOVEMBRO",
+          "sigla": "QZN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DO HERVAL",
+          "sigla": "SQE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SELBACH",
+          "sigla": "SXH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SOLEDADE",
+          "sigla": "SDD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAPERA",
+          "sigla": "TPA"
+        }
+      ]
+    },
+    {
+      "area": "552",
+      "nome": "SANTA MARIA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "AGUDO",
+          "sigla": "AUD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DILERMANDO DE AGUIAR",
+          "sigla": "DIAG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DONA FRANCISCA",
+          "sigla": "DOF"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FAXINAL DO SOTURNO",
+          "sigla": "FXO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ITAARA",
+          "sigla": "ITAA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IVORA",
+          "sigla": "IVO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JARI",
+          "sigla": "JARI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JULIO DE CASTILHOS",
+          "sigla": "JCS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA PALMA",
+          "sigla": "NVM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PARAISO DO SUL",
+          "sigla": "PXS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PINHAL GRANDE",
+          "sigla": "PIGR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "QUEVEDOS",
+          "sigla": "QUEV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RESTINGA SECA",
+          "sigla": "RSC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA MARIA",
+          "sigla": "SMA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOAO DO POLESINE",
+          "sigla": "SJPN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO MARTINHO DA SERRA",
+          "sigla": "SAMT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO PEDRO DO SUL",
+          "sigla": "SPL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SILVEIRA MARTINS",
+          "sigla": "SMW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TOROPI",
+          "sigla": "TORP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUPANCIRETA",
+          "sigla": "TPE"
+        }
+      ]
+    },
+    {
+      "area": "552A",
+      "nome": "SANTIAGO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "CAPÃO DO CIPÓ",
+          "sigla": "CODC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JAGUARI",
+          "sigla": "JGI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MANOEL VIANA",
+          "sigla": "MAVA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MATA",
+          "sigla": "MTX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA ESPERANCA DO SUL",
+          "sigla": "NEL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTIAGO",
+          "sigla": "STO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO FRANCISCO DE ASSIS",
+          "sigla": "SFC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO VICENTE DO SUL",
+          "sigla": "SVC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "UNISTALDA",
+          "sigla": "UNIS"
+        }
+      ]
+    },
+    {
+      "area": "552B",
+      "nome": "SÃO GABRIEL",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "CACAPAVA DO SUL",
+          "sigla": "CPU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FORMIGUEIRO",
+          "sigla": "FMG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAVRAS DO SUL",
+          "sigla": "LVL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA MARGARIDA DO SUL",
+          "sigla": "SMGR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO GABRIEL",
+          "sigla": "SGB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO SEPE",
+          "sigla": "SEE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VILA NOVA DO SUL",
+          "sigla": "VINV"
+        }
+      ]
+    },
+    {
+      "area": "552D",
+      "nome": "SANTANA DO LIVRAMENTO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "SANTANA DO LIVRAMENTO",
+          "sigla": "SIV"
+        }
+      ]
+    },
+    {
+      "area": "552E",
+      "nome": "ROSARIO DO SUL",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "CACEQUI",
+          "sigla": "CQI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ROSARIO DO SUL",
+          "sigla": "RRS"
+        }
+      ]
+    },
+    {
+      "area": "553",
+      "nome": "SANTO ANGELO",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "BOSSOROCA",
+          "sigla": "BSR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAIBATE",
+          "sigla": "CXI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CERRO LARGO",
+          "sigla": "CRR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DEZESSEIS DE NOVEMBRO",
+          "sigla": "DZN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ENTRE-IJUIS",
+          "sigla": "EIJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "EUGENIO DE CASTRO",
+          "sigla": "EGC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GARRUCHOS",
+          "sigla": "GARH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GUARANI DAS MISSOES",
+          "sigla": "GMS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ITACURUBI",
+          "sigla": "ICQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MATO QUEIMADO",
+          "sigla": "MAQI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PIRAPO",
+          "sigla": "PIQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTO XAVIER",
+          "sigla": "PXR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ROLADOR",
+          "sigla": "ROLA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ROQUE GONZALES",
+          "sigla": "RGZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SALVADOR DAS MISSOES",
+          "sigla": "SVDM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO ANGELO",
+          "sigla": "SAN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO ANTONIO DAS MISSOES",
+          "sigla": "SDE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO LUIZ GONZAGA",
+          "sigla": "SIA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO MIGUEL DAS MISSOES",
+          "sigla": "SZM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO NICOLAU",
+          "sigla": "SNC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO PAULO DAS MISSOES",
+          "sigla": "SKM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO PEDRO DO BUTIA",
+          "sigla": "SPDB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SETE DE SETEMBRO",
+          "sigla": "SEST"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VITORIA DAS MISSOES",
+          "sigla": "VTMS"
+        }
+      ]
+    },
+    {
+      "area": "553A",
+      "nome": "SANTA ROSA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ALECRIM",
+          "sigla": "AEM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ALEGRIA",
+          "sigla": "AGQ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BARRA DO GUARITA",
+          "sigla": "BAGI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOA VISTA DO BURICA",
+          "sigla": "BTB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOM PROGRESSO",
+          "sigla": "BOPR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BRAGA",
+          "sigla": "BRX"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPINA DAS MISSOES",
+          "sigla": "CYI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAMPO NOVO",
+          "sigla": "CMV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CANDIDO GODOI",
+          "sigla": "CYG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CORONEL BICACO",
+          "sigla": "CEB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRISSIUMAL",
+          "sigla": "CSU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DERRUBADAS",
+          "sigla": "DERU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOUTOR MAURICIO CARDOSO",
+          "sigla": "DMC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ESPERANCA DO SUL",
+          "sigla": "ESPA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "GIRUA",
+          "sigla": "GRA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HORIZONTINA",
+          "sigla": "HZA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "HUMAITA",
+          "sigla": "HUA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "INDEPENDENCIA",
+          "sigla": "IDD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MIRAGUAI",
+          "sigla": "MRG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA CANDELARIA",
+          "sigla": "NVNR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO MACHADO",
+          "sigla": "NVMO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTO LUCENA",
+          "sigla": "PUC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTO MAUA",
+          "sigla": "POMU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PORTO VERA CRUZ",
+          "sigla": "PVCZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "REDENTORA",
+          "sigla": "RTO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA ROSA",
+          "sigla": "SRO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO CRISTO",
+          "sigla": "STC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DO INHACORA",
+          "sigla": "SJIN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO MARTINHO",
+          "sigla": "SIH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SEDE NOVA",
+          "sigla": "SVJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SENADOR SALGADO FILHO",
+          "sigla": "SAFI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TENENTE PORTELA",
+          "sigla": "TTP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TIRADENTES DO SUL",
+          "sigla": "TIRE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES DE MAIO",
+          "sigla": "TMI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TRES PASSOS",
+          "sigla": "TEP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUCUNDUVA",
+          "sigla": "TDU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TUPARENDI",
+          "sigla": "TUD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "UBIRETAMA",
+          "sigla": "UBIE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VISTA GAUCHA",
+          "sigla": "VAG"
+        }
+      ]
+    },
+    {
+      "area": "553B",
+      "nome": "CRUZ ALTA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "AJURICABA",
+          "sigla": "AJR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "AUGUSTO PESTANA",
+          "sigla": "ASP"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOA VISTA DO CADEADO",
+          "sigla": "BCDO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOA VISTA DO INCRA",
+          "sigla": "BVIC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOZANO",
+          "sigla": "BOZN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CATUIPE",
+          "sigla": "CTU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CONDOR",
+          "sigla": "CWR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CORONEL BARROS",
+          "sigla": "COBO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRUZ ALTA",
+          "sigla": "CZA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FORTALEZA DOS VALOS",
+          "sigla": "FZV"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IJUI",
+          "sigla": "IJI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "INHACORA",
+          "sigla": "INRA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JACUIZINHO",
+          "sigla": "JACZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JOIA",
+          "sigla": "JOW"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVA RAMADA",
+          "sigla": "NVRD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PANAMBI",
+          "sigla": "PMB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PEJUCARA",
+          "sigla": "PJA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SALDANHA MARINHO",
+          "sigla": "SHN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SALTO DO JACUI",
+          "sigla": "SCJ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTA BARBARA DO SUL",
+          "sigla": "SBU"
+        }
+      ]
+    },
+    {
+      "area": "553C",
+      "nome": "PALMEIRA DAS MISSOES",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ALPESTRE",
+          "sigla": "ASR"
+        },
+        {
+          "uf": "RS",
+          "municipio": "AMETISTA DO SUL",
+          "sigla": "AMSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "BOA VISTA DAS MISSOES",
+          "sigla": "BVSA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CAICARA",
+          "sigla": "CYC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CERRO GRANDE",
+          "sigla": "CGC"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CHIAPETTA",
+          "sigla": "CXE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "CRISTAL DO SUL",
+          "sigla": "CSSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "DOIS IRMAOS DAS MISSOES",
+          "sigla": "DIMS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "ERVAL SECO",
+          "sigla": "EVS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "FREDERICO WESTPHALEN",
+          "sigla": "FWN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "IRAI",
+          "sigla": "IAY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "JABOTICABA",
+          "sigla": "JBT"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LAJEADO DO BUGRE",
+          "sigla": "LJBE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "LIBERATO SALZANO",
+          "sigla": "LLZ"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO BARREIRO",
+          "sigla": "NVBO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "NOVO TIRADENTES",
+          "sigla": "NVTS"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PALMEIRA DAS MISSOES",
+          "sigla": "PMM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PALMITINHO",
+          "sigla": "PMH"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PINHAL",
+          "sigla": "PIK"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PINHEIRINHO DO VALE",
+          "sigla": "PINN"
+        },
+        {
+          "uf": "RS",
+          "municipio": "PLANALTO",
+          "sigla": "PNO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "RODEIO BONITO",
+          "sigla": "ROB"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAGRADA FAMILIA",
+          "sigla": "SGFA"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SANTO AUGUSTO",
+          "sigla": "SUG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO JOSE DAS MISSOES",
+          "sigla": "SAJE"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SÃO PEDRO DAS MISSÕES",
+          "sigla": "SPDM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO VALERIO DO SUL",
+          "sigla": "SAVO"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SEBERI",
+          "sigla": "SBY"
+        },
+        {
+          "uf": "RS",
+          "municipio": "TAQUARUCU DO SUL",
+          "sigla": "TSL"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VICENTE DUTRA",
+          "sigla": "VCD"
+        },
+        {
+          "uf": "RS",
+          "municipio": "VISTA ALEGRE",
+          "sigla": "VAL"
+        }
+      ]
+    },
+    {
+      "area": "554",
+      "nome": "ALEGRETE",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ALEGRETE",
+          "sigla": "ALG"
+        },
+        {
+          "uf": "RS",
+          "municipio": "QUARAI",
+          "sigla": "QRI"
+        }
+      ]
+    },
+    {
+      "area": "554A",
+      "nome": "SAO BORJA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "ITAQUI",
+          "sigla": "IQI"
+        },
+        {
+          "uf": "RS",
+          "municipio": "MACAMBARA",
+          "sigla": "MACM"
+        },
+        {
+          "uf": "RS",
+          "municipio": "SAO BORJA",
+          "sigla": "SJA"
+        }
+      ]
+    },
+    {
+      "area": "554B",
+      "nome": "URUGUAIANA",
+      "municipios": [
+        {
+          "uf": "RS",
+          "municipio": "BARRA DO QUARAI",
+          "sigla": "BAQU"
+        },
+        {
+          "uf": "RS",
+          "municipio": "URUGUAIANA",
+          "sigla": "UGN"
+        }
+      ]
+    }
+  ]
+}
